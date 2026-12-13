@@ -1,0 +1,10 @@
+# data and intermediate files
+data/ori/
+data/olist/
+data/*.pkl
+out/
+hasil_analisis.zip
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
