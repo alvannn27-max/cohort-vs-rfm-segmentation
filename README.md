@@ -82,7 +82,7 @@ This repository accompanies a manuscript that is currently in preparation. Citat
 
 ## License
 
-The code is released under the MIT License (see `LICENSE`). The datasets are **not** covered by this license; they remain under their original licenses.
+The code is released under the MIT License (see `Muhammad Rafa Kuswanto, Luthfiah Az Zahra, Alifha Yashinta Rachman, Mohammad Givi Efgivia`). The datasets are **not** covered by this license; they remain under their original licenses.
 
 ## Contact
 
